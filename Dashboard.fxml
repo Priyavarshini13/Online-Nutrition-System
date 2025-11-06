@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.application.DashboardController">
+    <children>
+        <VBox alignment="CENTER" spacing="15"
+              AnchorPane.topAnchor="20" AnchorPane.leftAnchor="20"
+              AnchorPane.rightAnchor="20" AnchorPane.bottomAnchor="20">
+
+            <Label text="🏠 Online Nutrition System"
+                   style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #2E7D32;" />
+
+            <Button text="🍴 Add Meal"
+                    onAction="#openAddMeal"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 18 8 18;" />
+
+            <Button text="👀 View Meals"
+                    onAction="#openViewMeals"
+                    style="-fx-background-color: #FF9800; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 18 8 18;" />
+
+            <Button text="🍽 Food Log"
+                    onAction="#openFoodLog"
+                    style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 18 8 18;" />
+
+            <Button text="📈 Progress Tracker"
+                    onAction="#openProgress"
+                    style="-fx-background-color: #9C27B0; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 18 8 18;" />
+
+            <Button text="🍱 Meal Plan"
+                    onAction="#openMealPlan"
+                    style="-fx-background-color: #FF5722; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 18 8 18;" />
+
+            <Button text="🚪 Logout"
+                    onAction="#logout"
+                    style="-fx-background-color: #F44336; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 18 8 18;" />
+        </VBox>
+    </children>
+</AnchorPane>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.application.ProgressController">
+    <children>
+        <VBox spacing="15" alignment="CENTER"
+              AnchorPane.topAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10">
+              
+            <Label text="📈 Nutrition Progress" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+            
+            <LineChart fx:id="progressChart" prefHeight="400" prefWidth="600">
+                <xAxis>
+                    <CategoryAxis label="Days of the Week"/>
+                </xAxis>
+                <yAxis>
+                    <NumberAxis label="Calories (kcal)"/>
+                </yAxis>
+            </LineChart>
+            
+            <Label fx:id="summaryLabel" style="-fx-font-size: 16px; -fx-text-fill: #2E7D32;"/>
+
+            <!-- ✅ Back button -->
+            <Button text="⬅ Back to Dashboard" onAction="#goBackToDashboard"
+                    style="-fx-background-color: #9E9E9E; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 6 14 6 14;" />
+        </VBox>
+    </children>
+</AnchorPane>

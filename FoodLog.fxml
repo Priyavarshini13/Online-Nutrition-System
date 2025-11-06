@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.application.FoodLogController">
+    <children>
+        <VBox spacing="15" alignment="TOP_CENTER"
+              AnchorPane.topAnchor="10.0" AnchorPane.leftAnchor="10.0"
+              AnchorPane.rightAnchor="10.0" AnchorPane.bottomAnchor="10.0">
+
+            <Label text="🍽 Food Log Tracker" style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+            <GridPane hgap="10" vgap="10">
+                <columnConstraints>
+                    <ColumnConstraints halignment="RIGHT" />
+                    <ColumnConstraints hgrow="ALWAYS" />
+                </columnConstraints>
+
+                <Label text="Date:" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+                <DatePicker fx:id="datePicker" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+
+                <Label text="Meal Name:" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+                <TextField fx:id="mealNameField" promptText="e.g. White Rice with Curry" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+
+                <Label text="Calories (kcal):" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+                <TextField fx:id="caloriesField" promptText="e.g. 250" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+
+                <Label text="Protein (g):" GridPane.rowIndex="3" GridPane.columnIndex="0" />
+                <TextField fx:id="proteinField" promptText="e.g. 5" GridPane.rowIndex="3" GridPane.columnIndex="1" />
+
+                <Label text="Carbs (g):" GridPane.rowIndex="4" GridPane.columnIndex="0" />
+                <TextField fx:id="carbsField" promptText="e.g. 45" GridPane.rowIndex="4" GridPane.columnIndex="1" />
+
+                <Label text="Fats (g):" GridPane.rowIndex="5" GridPane.columnIndex="0" />
+                <TextField fx:id="fatsField" promptText="e.g. 3" GridPane.rowIndex="5" GridPane.columnIndex="1" />
+            </GridPane>
+
+            <Button text="➕ Add Food Log" onAction="#addFoodLog"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 6 14 6 14;" />
+
+            <ScrollPane fitToWidth="true" prefHeight="200">
+                <content>
+                    <VBox fx:id="logListContainer" spacing="5">
+                        <padding>
+                            <Insets top="10" right="10" bottom="10" left="10"/>
+                        </padding>
+                   </VBox>
+               </content>
+           </ScrollPane>
+
+
+            <Label fx:id="totalCaloriesLabel" text="Total Calories: 0 kcal"
+                   style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #2E7D32;" />
+
+            <!-- ✅ Back to Dashboard button -->
+            <Button text="⬅ Back to Dashboard" onAction="#goBackToDashboard"
+                    style="-fx-background-color: #9E9E9E; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 6 14 6 14;" />
+        </VBox>
+    </children>
+</AnchorPane>

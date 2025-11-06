@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.application.ViewMealsController">
+
+    <center>
+        <TableView fx:id="mealTable" prefWidth="500">
+            <columns>
+                <TableColumn fx:id="mealNameColumn" text="Meal Name" prefWidth="100" />
+                <TableColumn fx:id="caloriesColumn" text="Calories" prefWidth="100" />
+                <TableColumn fx:id="proteinColumn" text="Protein" prefWidth="100" />
+                <TableColumn fx:id="carbsColumn" text="Carbs" prefWidth="100" />
+                <TableColumn fx:id="fatsColumn" text="Fats" prefWidth="100" />
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER" spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10" />
+            </padding>
+            <Button text="Back to Dashboard" onAction="#goBack" />
+        </HBox>
+    </bottom>
+
+</BorderPane>
